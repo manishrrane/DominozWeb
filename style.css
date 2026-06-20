@@ -1,0 +1,93 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:blueviolet;
+}
+
+header{
+    background:#006491;
+    color:white;
+    padding:15px 30px;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffcc00;
+}
+
+.banner{
+    height:450px;
+    background-image:url("images/banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+}
+
+.banner h1{
+    font-size:50px;
+}
+
+.btn{
+    background:#e31837;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.section{
+    padding:30px;
+}
+
+.products{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px lightgray;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+footer{
+    background:#006491;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+input, textarea{
+    width:300px;
+    padding:10px;
+}
